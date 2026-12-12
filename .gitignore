@@ -1,0 +1,46 @@
+# Python virtual environment
+.venv/
+venv/
+
+# AI models and downloaded dependencies
+.cache/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Temporary processing files
+temp/
+tmp/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated media files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.srt
+
+# Logs
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store
